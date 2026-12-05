@@ -1,292 +1,1051 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="it">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#123b68">
-<meta name="description" content="Profilo professionale di Vincenzo DIBENEDETTO.">
-<title>Vincenzo DIBENEDETTO | Profilo professionale</title>
-<style>
-:root{
-  --blue:#30221e; --blue2:#9b6042; --gold:#c9854b; --gold-light:#f3dfca;
-  --ink:#f3e9de; --muted:#bca99a; --paper:#191513; --line:#49362d; --white:#241d19;
-  --max:1160px; --shadow:0 16px 42px rgba(18,59,104,.10);
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:Inter,Segoe UI,Roboto,Arial,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65}
-a{color:inherit}
-.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-.topline{height:5px;background:linear-gradient(90deg,#211815 0 68%,var(--gold) 68% 100%)}
-header{position:sticky;top:0;z-index:20;background:rgba(28,22,19,.96);backdrop-filter:blur(12px);border-bottom:1px solid #3d2d25}
-.nav{height:82px;display:flex;justify-content:space-between;align-items:center;gap:25px}
-.brand{display:flex;align-items:center;gap:13px;text-decoration:none;min-width:0}
-.brand-mark{height:45px;width:45px;border-radius:12px;background:#8d5339;color:#fff3e6;display:grid;place-items:center;font-size:1rem;font-weight:850;letter-spacing:-.06em;box-shadow:inset 0 -4px 0 rgba(230,162,60,.9)}
-.brand-text{display:flex;flex-direction:column;line-height:1.15}
-.brand-text strong{font-size:.94rem;letter-spacing:.035em;color:#e7d5c5}
-.brand-text small{font-size:.68rem;color:var(--muted);letter-spacing:.09em;text-transform:uppercase;margin-top:5px}
-nav{display:flex;align-items:center;gap:24px}
-nav a{text-decoration:none;font-size:.86rem;color:#c7b4a5;font-weight:600}
-nav a:hover{color:#e7d5c5}
-.nav-cta{border-radius:7px;background:#a96542;color:#fff5ea!important;padding:10px 16px;box-shadow:0 4px 12px rgba(18,59,104,.12)}
-.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 82% 20%,rgba(139,78,52,.32),transparent 36%),linear-gradient(118deg,#211815 0%,#30221e 58%,#493025 100%);color:#f7ede3;padding:88px 0 76px}
-.hero:before{content:"";position:absolute;width:510px;height:510px;border:1px solid rgba(230,177,126,.14);border-radius:50%;right:-110px;top:-250px}
-.hero:after{content:"";position:absolute;width:350px;height:350px;border:1px solid rgba(201,133,75,.28);border-radius:50%;right:10px;bottom:-260px}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:70px}
-.eyebrow{display:flex;align-items:center;gap:11px;color:#e5ad79;font-size:.76rem;font-weight:800;letter-spacing:.15em;text-transform:uppercase}
-.eyebrow:before{content:"";width:30px;height:3px;background:var(--gold)}
-h1{font-size:clamp(3rem,6.4vw,5.6rem);line-height:.98;letter-spacing:-.07em;margin:22px 0 25px;font-weight:800}
-h1 span{color:#dfa16d}
-.lead{font-size:clamp(1.08rem,1.8vw,1.25rem);line-height:1.8;color:#d6c5b7;max-width:690px;margin:0}
-.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 18px;border-radius:7px;text-decoration:none;font-size:.9rem;font-weight:750;transition:.2s;border:1px solid transparent}
-.btn-gold{background:var(--gold);color:#182b40}
-.btn-gold:hover{background:#f2b954;transform:translateY(-2px)}
-.btn-outline{border-color:rgba(255,255,255,.5);color:white;background:rgba(255,255,255,.04)}
-.btn-outline:hover{background:rgba(255,255,255,.12)}
-.profile-panel{background:#2b211c;color:#f3e9de;border-radius:14px;padding:28px;box-shadow:0 22px 60px rgba(0,0,0,.32);border:1px solid #584033;border-top:4px solid var(--gold)}
-.monogram{width:78px;height:78px;border-radius:12px;background:#493025;color:#f3d9c3;display:grid;place-items:center;font-size:1.7rem;font-weight:850;letter-spacing:-.06em;border:1px solid #644838}
-.panel-label{margin:22px 0 6px;color:#dfa16d;font-size:.72rem;font-weight:850;letter-spacing:.13em;text-transform:uppercase}
-.profile-panel h2{font-size:1.42rem;line-height:1.3;letter-spacing:-.04em;margin:0 0 12px}
-.profile-panel p{margin:0;color:var(--muted);font-size:.92rem}
-.mini-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:19px}
-.mini-tags span{background:#3a2b24;border:1px solid #594235;border-radius:5px;padding:6px 8px;font-size:.72rem;font-weight:650;color:#e4c5aa}
-section{padding:82px 0}
-.section-head{max-width:760px;margin-bottom:38px}
-.kicker{font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;color:#c9854b;font-weight:850;display:flex;align-items:center;gap:10px}
-.kicker:before{content:"";width:22px;height:3px;background:var(--gold)}
-h2.section-title{font-size:clamp(2rem,4vw,3.15rem);letter-spacing:-.065em;line-height:1.1;margin:13px 0 15px;color:#e7d5c5}
-.section-intro{font-size:1.03rem;color:var(--muted);margin:0}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
-.about-copy p{margin-top:0;color:#536273;font-size:1rem}
-.quote{background:#241d19;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:0 10px 10px 0;padding:24px;font-size:1.22rem;line-height:1.55;font-weight:700;letter-spacing:-.025em;color:var(--blue);box-shadow:var(--shadow)}
-.principles{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:17px}
-.principle{background:#241d19;border:1px solid var(--line);border-radius:9px;padding:17px}
-.principle strong{display:block;color:#e7d5c5;font-size:.92rem;margin-bottom:4px}
-.principle span{font-size:.83rem;color:var(--muted)}
-.blue-section{background:#211b17}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
-.card{background:#241d19;border:1px solid var(--line);border-radius:11px;padding:25px;min-height:220px;position:relative;overflow:hidden;transition:.2s}
-.card:before{content:"";position:absolute;top:0;left:0;width:54px;height:4px;background:var(--gold)}
-.card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-.card-number{font-size:.73rem;color:#c9854b;font-weight:850;letter-spacing:.12em}
-.card h3{font-size:1.15rem;letter-spacing:-.03em;margin:19px 0 9px;color:#e7d5c5}
-.card p{font-size:.91rem;color:var(--muted);margin:0}
-.experience{display:grid;grid-template-columns:210px 1fr;gap:35px;padding:29px 0;border-top:1px solid var(--line)}
-.experience:last-child{border-bottom:1px solid var(--line)}
-.exp-meta{font-size:.84rem;color:var(--muted)}
-.exp-meta strong{display:block;color:#e7d5c5;font-size:.95rem;margin-bottom:5px}
-.exp-content h3{margin:0 0 4px;font-size:1.27rem;letter-spacing:-.035em;color:#e7d5c5}
-.org{font-weight:700;color:#bca99a;font-size:.93rem}
-.exp-content p{color:var(--muted);margin:12px 0 0}
-.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}
-.tag{font-size:.74rem;color:#d8b99f;border:1px solid #49362d;padding:5px 9px;border-radius:5px;background:#2c231e}
-.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
-.edu{padding:25px;border-radius:11px;border:1px solid var(--line);background:#241d19;position:relative}
-.edu:before{content:"";position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--gold);border-radius:11px 0 0 11px}
-.edu .year{font-size:.73rem;color:#c9854b;font-weight:850;text-transform:uppercase;letter-spacing:.1em}
-.edu h3{margin:11px 0 6px;font-size:1.1rem;line-height:1.4;letter-spacing:-.025em;color:#e7d5c5}
-.edu p{margin:0;color:var(--muted);font-size:.9rem}
-.contact{background:#a96542;color:#fff5ea;padding:72px 0;position:relative;overflow:hidden}
-.contact:after{content:"";position:absolute;width:340px;height:340px;border:1px solid rgba(230,162,60,.28);border-radius:50%;right:-90px;top:-170px}
-.contact-grid{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:center;gap:35px}
-.contact .kicker{color:#e5ad79}
-.contact h2{font-size:clamp(2.1rem,4.4vw,3.55rem);line-height:1.05;letter-spacing:-.065em;margin:12px 0;color:#fff}
-.contact p{color:#d8e4ef;max-width:610px}
-.contact .btn-gold{background:var(--gold);color:#172638}
-footer{background:#110e0c;padding:22px 0;color:#bca99a;font-size:.8rem}
-.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
-@media(max-width:820px){
- nav{gap:13px}nav a:not(.nav-cta){display:none}
- .hero{padding:62px 0}.hero-grid,.about-grid{grid-template-columns:1fr;gap:34px}
- .profile-panel{max-width:540px}.cards{grid-template-columns:1fr 1fr}
- .experience{grid-template-columns:1fr;gap:8px}.contact-grid{align-items:flex-start;flex-direction:column}
- section{padding:62px 0}
-}
-@media(max-width:560px){
- .wrap{width:calc(100% - 30px)}.nav{height:70px}.brand-text small{font-size:.59rem}
- .cards,.edu-grid,.principles{grid-template-columns:1fr}
- h1{font-size:3.25rem}.hero-grid{gap:30px}
-}
-@media print{header,.actions{display:none}.hero,section,.contact{padding:35px 0}.profile-panel,.card{box-shadow:none}}
-</style>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1">
+        <meta name="description" content="Vincenzo Dibenedetto — consulenza, organizzazione e innovazione digitale">
+        <title>Vincenzo Dibenedetto — Portfolio</title>
+        <style>
+            :root {
+                --ink: #141b2d;
+                --blue: #2549f5;
+                --paper: #f5f6f9;
+                --muted: #5e6677;
+                --line: #dfe3ec;
+            }
 
-<style id="warm-dark-overrides">
-body{background:#191513;color:#f3e9de}
-header{background:rgba(28,22,19,.96)!important;border-bottom-color:#49362d!important}
-.brand-text strong{color:#f4e8dc!important}
-nav a{color:#c7b4a5!important}
-nav a:hover{color:#e6b17e!important}
-.hero{background:radial-gradient(ellipse at 82% 20%,rgba(139,78,52,.32),transparent 36%),linear-gradient(118deg,#211815 0%,#30221e 58%,#493025 100%)!important}
-.hero:before{border-color:rgba(230,177,126,.14)!important}
-.hero:after{border-color:rgba(201,133,75,.28)!important}
-.eyebrow,.kicker,.card-number,.exp-meta strong,.edu .year,.panel-label{color:#dfa16d!important}
-h2.section-title,.card h3,.exp-content h3,.edu h3{color:#f0dfcf!important}
-.lead,.section-intro,.about-copy p,.card p,.exp-meta,.exp-content p,.edu p,.principle span{color:#bca99a!important}
-.profile-panel,.card,.principle,.edu,.quote{background:#241d19!important;color:#f3e9de!important;border-color:#49362d!important}
-.profile-panel{border-top-color:#c9854b!important}
-.monogram{background:#493025!important;color:#f3d9c3!important;border-color:#644838!important}
-.mini-tags span,.tag{background:#30241e!important;border-color:#594235!important;color:#e4c5aa!important}
-.blue-section{background:#211b17!important}
-.principle strong{color:#f0dfcf!important}
-.quote{border-left-color:#c9854b!important}
-.card:before,.edu:before{background:#c9854b!important}
-.contact{background:linear-gradient(115deg,#211815,#493025)!important}
-.contact .kicker{color:#e5ad79!important}
-.contact p{color:#d6c5b7!important}
-.btn-gold{background:#c9854b!important;color:#211712!important}
-.btn-outline{border-color:#795744!important;color:#f6e8db!important}
-footer{background:#110e0c!important;color:#bca99a!important}
-@media(max-width:820px){nav a:not(.nav-cta){display:none}}
-</style>
+            * {
+                box-sizing: border-box;
+            }
 
-</head>
-<body>
-<div class="topline"></div>
-<header>
-  <div class="wrap nav">
-    <a class="brand" href="#inizio" aria-label="Vincenzo DIBENEDETTO, inizio pagina">
-      <span class="brand-mark">VD</span>
-      <span class="brand-text"><strong>VINCENZO DIBENEDETTO</strong><small>Profilo professionale</small></span>
-    </a>
-    <nav aria-label="Navigazione principale">
-      <a href="#profilo">Chi sono</a><a href="#competenze">Competenze</a><a href="#esperienza">Esperienza</a><a href="#formazione">Formazione</a><a class="nav-cta" href="#contatti">Contatti</a>
-    </nav>
-  </div>
-</header>
-<main>
-<section class="hero" id="inizio">
-  <div class="wrap hero-grid">
-    <div>
-      <div class="eyebrow">Profilo professionale</div>
-      <h1>Vincenzo<br><span>DIBENEDETTO</span></h1>
-      <p class="lead">Consulente, ingegnere gestionale e professionista della trasformazione organizzativa e digitale. Mi occupo di connettere strategia, persone, processi e tecnologia per accompagnare organizzazioni complesse nei percorsi di cambiamento.</p>
-      <div class="actions">
-        <a class="btn btn-gold" href="#esperienza">Il mio percorso <span aria-hidden="true">↗</span></a>
-        <a class="btn btn-outline" href="#contatti">Contattami</a>
-      </div>
-    </div>
-    <aside class="profile-panel" aria-label="Sintesi del profilo">
-      <div class="monogram" aria-hidden="true">VD</div>
-      <div class="panel-label">In sintesi</div>
-      <h2>Visione analitica.<br>Approccio concreto.</h2>
-      <p>Un percorso tra consulenza, innovazione, organizzazione e analisi dei dati, con l’interesse per i contesti in cui il cambiamento può generare un impatto reale sulle persone e sui servizi.</p>
-      <div class="mini-tags"><span>Consulenza</span><span>Strategia</span><span>Processi</span><span>Innovazione</span><span>Data analytics</span></div>
-    </aside>
-  </div>
-</section>
+            html {
+                scroll-behavior: smooth;
+                scroll-padding-top: 95px;
+            }
 
-<section id="profilo">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="kicker">Chi sono</div>
-      <h2 class="section-title">Curiosità, metodo e voglia di costruire.</h2>
-      <p class="section-intro">Il mio profilo nasce dall’incontro tra formazione ingegneristica, esperienza consulenziale e interesse per l’evoluzione delle organizzazioni.</p>
-    </div>
-    <div class="about-grid">
-      <div class="about-copy">
-        <p>Sono un professionista con una formazione in Ingegneria Gestionale e un percorso lavorativo nella consulenza. Mi interessa capire come funzionano i sistemi complessi, individuare opportunità di miglioramento e accompagnare le persone nella traduzione delle idee in risultati concreti.</p>
-        <p>Nel mio lavoro alterno analisi e confronto con gli stakeholder, visione d’insieme e attenzione ai dettagli operativi. Credo nel valore della collaborazione tra competenze diverse e nella capacità di unire pensiero strutturato, ascolto e pragmatismo.</p>
-        <p>La formazione continua e il confronto con persone ed esperienze differenti sono per me strumenti essenziali per crescere, ampliare la prospettiva e affrontare nuove sfide.</p>
-      </div>
-      <div>
-        <div class="quote">“L’innovazione parte dalle persone: capire i bisogni, mettere in relazione le competenze e trasformare le idee in valore.”</div>
-        <div class="principles">
-          <div class="principle"><strong>Visione d’insieme</strong><span>Comprendere le connessioni tra strategia, persone e processi.</span></div>
-          <div class="principle"><strong>Metodo analitico</strong><span>Leggere i dati e affrontare i problemi con struttura.</span></div>
-          <div class="principle"><strong>Concretezza</strong><span>Portare le idee verso soluzioni applicabili.</span></div>
-          <div class="principle"><strong>Collaborazione</strong><span>Valorizzare il confronto e il lavoro multidisciplinare.</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+            body {
+                margin: 0;
+                background: var(--paper);
+                color: var(--ink);
+                font: 16px/1.6 'Inter',Arial,sans-serif;
+            }
 
-<section class="blue-section" id="competenze">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="kicker">Competenze e interessi professionali</div>
-      <h2 class="section-title">Un profilo trasversale.</h2>
-      <p class="section-intro">Competenze che uniscono capacità analitiche, sensibilità organizzativa e attitudine a lavorare in contesti dinamici e multidisciplinari.</p>
-    </div>
-    <div class="cards">
-      <article class="card"><div class="card-number">01 / STRATEGIA</div><h3>Consulenza direzionale</h3><p>Supportare le organizzazioni nella lettura delle priorità, nella definizione degli obiettivi e nella costruzione di percorsi di evoluzione.</p></article>
-      <article class="card"><div class="card-number">02 / ORGANIZZAZIONE</div><h3>Processi e modelli operativi</h3><p>Analizzare il funzionamento delle attività, chiarire ruoli e responsabilità e individuare opportunità di miglioramento.</p></article>
-      <article class="card"><div class="card-number">03 / INNOVAZIONE</div><h3>Trasformazione digitale</h3><p>Connettere esigenze organizzative e possibilità tecnologiche, con attenzione all’adozione e al valore generato.</p></article>
-      <article class="card"><div class="card-number">04 / DATI</div><h3>Analisi e data analytics</h3><p>Utilizzare dati e informazioni come supporto alla comprensione dei fenomeni e a decisioni più consapevoli.</p></article>
-      <article class="card"><div class="card-number">05 / RELAZIONI</div><h3>Stakeholder engagement</h3><p>Favorire il dialogo tra professionalità differenti, raccogliere bisogni e facilitare il lavoro condiviso.</p></article>
-      <article class="card"><div class="card-number">06 / CAMBIAMENTO</div><h3>Progettazione e implementazione</h3><p>Trasformare le linee di indirizzo in attività, coordinare prospettive diverse e mantenere il focus sugli obiettivi.</p></article>
-    </div>
-  </div>
-</section>
+            a {
+                color: inherit;
+                text-decoration: none;
+            }
 
-<section id="esperienza">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="kicker">Esperienza professionale</div>
-      <h2 class="section-title">Il percorso lavorativo.</h2>
-      <p class="section-intro">Un’esperienza consulenziale in cui affrontare problemi complessi, lavorare con interlocutori diversi e contribuire a progetti di cambiamento.</p>
-    </div>
-    <div class="experience">
-      <div class="exp-meta"><strong>Esperienza attuale</strong>Consulenza</div>
-      <div class="exp-content">
-        <h3>Senior Health-care Consultant</h3>
-        <div class="org">Partner4Innovation – Gruppo Digital360</div>
-        <p>Attività di consulenza strategica e organizzativa a supporto di percorsi di trasformazione e innovazione. Il ruolo richiede di comprendere il contesto, analizzare i processi, facilitare il confronto tra stakeholder e contribuire a tradurre gli obiettivi in iniziative concrete.</p>
-        <div class="tag-row"><span class="tag">Consulenza</span><span class="tag">Strategia</span><span class="tag">Organizzazione</span><span class="tag">Innovazione digitale</span></div>
-      </div>
-    </div>
-    <div class="experience">
-      <div class="exp-meta"><strong>Esperienze progettuali</strong>Contesti complessi</div>
-      <div class="exp-content">
-        <h3>Analisi e miglioramento dei servizi</h3>
-        <div class="org">Progetti in ambito pubblico e organizzativo</div>
-        <p>Partecipazione a progettualità che coinvolgono analisi dei bisogni, organizzazione delle risorse, esperienza dell’utente e revisione dei processi. Esperienze in contesti regionali differenti, tra cui Piemonte, Lombardia e Calabria, che hanno consolidato la capacità di adattarsi a organizzazioni e interlocutori diversi.</p>
-        <div class="tag-row"><span class="tag">Analisi dei processi</span><span class="tag">Esperienza utente</span><span class="tag">Servizi pubblici</span><span class="tag">Lavoro multidisciplinare</span></div>
-      </div>
-    </div>
-    <div class="experience">
-      <div class="exp-meta"><strong>Approccio di lavoro</strong>Dalla visione all’azione</div>
-      <div class="exp-content">
-        <h3>Progettazione e accompagnamento al cambiamento</h3>
-        <div class="org">Coordinamento tra bisogni, processi e strumenti</div>
-        <p>Un approccio che parte dall’ascolto e dalla comprensione del contesto, passa attraverso la definizione del modello operativo e prosegue con il confronto con gli utenti e il supporto all’implementazione. L’obiettivo è rendere le soluzioni comprensibili, sostenibili e realmente utilizzabili.</p>
-        <div class="tag-row"><span class="tag">Problem solving</span><span class="tag">Stakeholder management</span><span class="tag">Implementazione</span></div>
-      </div>
-    </div>
-  </div>
-</section>
+            button,a {
+                -webkit-tap-highlight-color: transparent;
+            }
 
-<section class="blue-section" id="formazione">
-  <div class="wrap">
-    <div class="section-head">
-      <div class="kicker">Formazione</div>
-      <h2 class="section-title">Una base solida, una prospettiva in evoluzione.</h2>
-      <p class="section-intro">La formazione ingegneristica mi ha dato strumenti per affrontare problemi complessi; il percorso di approfondimento sulla Pubblica Amministrazione amplia lo sguardo sui modelli organizzativi e sull’innovazione istituzionale.</p>
-    </div>
-    <div class="edu-grid">
-      <article class="edu"><div class="year">Laurea magistrale</div><h3>Ingegneria Gestionale</h3><p>Politecnico di Torino — percorso ICT &amp; Data Analytics. Formazione su gestione, sistemi, analisi dei dati e innovazione.</p></article>
-      <article class="edu"><div class="year">In corso</div><h3>Master di II livello in Organizzazione e Innovazione nella Pubblica Amministrazione</h3><p>Sole 24 Ore Formazione — approfondimento dei modelli organizzativi e dei processi di innovazione nella PA.</p></article>
-    </div>
-  </div>
-</section>
+            a:focus-visible,button:focus-visible {
+                outline: 3px solid #7690ff;
+                outline-offset: 5px;
+            }
 
-<section class="contact" id="contatti">
-  <div class="wrap contact-grid">
-    <div>
-      <div class="kicker">Contatti</div>
-      <h2>Le idee crescono<br>quando si condividono.</h2>
-      <p>Disponibile al confronto su progetti, opportunità professionali e iniziative di innovazione, organizzazione e trasformazione digitale.</p>
-    </div>
-    <div class="actions">
-      <!-- Sostituire il link generico con l'URL personale prima della pubblicazione -->
-      <a class="btn btn-gold" href="https://www.linkedin.com/in/vincenzo-dibenedetto-51b10a1a7" target="_blank" rel="noopener noreferrer">Collegati su LinkedIn ↗</a>
-      <a class="btn btn-outline" href="#inizio">Torna all’inizio ↑</a>
-    </div>
-  </div>
-</section>
-</main>
-<footer><div class="wrap footer-inner"><span>© <span id="year">2026</span> Vincenzo DIBENEDETTO</span><span>Consulenza · Organizzazione · Innovazione</span></div></footer>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
-</body>
+            .wrap {
+                width: min(1220px,calc(100% - 64px));
+                margin: auto;
+            }
+
+            header {
+                position: sticky;
+                top: 0;
+                z-index: 5;
+                background: #f5f6f9ed;
+                backdrop-filter: blur(16px);
+                border-bottom: 1px solid var(--line);
+            }
+
+            .nav {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                min-height: 80px;
+                gap: 24px;
+            }
+
+            .brand {
+                display: flex;
+                align-items: center;
+                gap: 12px;
+                font-weight: 800;
+                letter-spacing: -.05em;
+            }
+
+            .mark {
+                background: var(--ink);
+                color: white;
+                padding: 9px 12px;
+                border-radius: 12px;
+                font-size: 20px;
+            }
+
+            .navlinks {
+                display: flex;
+                gap: 28px;
+                align-items: center;
+                font-size: 13px;
+                font-weight: 700;
+            }
+
+            .navlinks a:hover {
+                color: var(--blue);
+            }
+
+            .pill {
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+                gap: 14px;
+                background: var(--blue);
+                color: white;
+                padding: 13px 22px;
+                border-radius: 100px;
+                font-weight: 700;
+                font-size: 14px;
+                transition: transform .2s;
+            }
+
+            .pill:hover {
+                transform: translateY(-3px);
+            }
+
+            .navlinks .pill:hover {
+                color: white;
+            }
+
+            .menu {
+                display: none;
+            }
+
+            .hero {
+                padding: 72px 0 42px;
+            }
+
+            .hero-grid {
+                display: grid;
+                grid-template-columns: 1.55fr 1fr;
+                gap: 18px;
+            }
+
+            .hero-copy {
+                padding: 30px 0 24px;
+            }
+
+            .eyebrow,.label {
+                font-size: 11px;
+                letter-spacing: .16em;
+                text-transform: uppercase;
+                font-weight: 800;
+            }
+
+            .eyebrow {
+                display: flex;
+                align-items: center;
+                gap: 9px;
+                color: var(--blue);
+            }
+
+            .dot {
+                width: 9px;
+                height: 9px;
+                border-radius: 50%;
+                background: var(--blue);
+            }
+
+            h1 {
+                font-size: clamp(54px,7vw,100px);
+                line-height: .98;
+                letter-spacing: -.085em;
+                margin: 28px 0 24px;
+                font-weight: 800;
+            }
+
+            h1 em {
+                font-style: normal;
+                color: var(--blue);
+            }
+
+            .lead {
+                max-width: 570px;
+                font-size: 20px;
+                color: var(--muted);
+                line-height: 1.65;
+            }
+
+            .actions {
+                display: flex;
+                align-items: center;
+                gap: 24px;
+                flex-wrap: wrap;
+                margin-top: 30px;
+            }
+
+            .plain {
+                font-size: 14px;
+                font-weight: 750;
+                border-bottom: 1px solid var(--ink);
+            }
+
+            .visual {
+                position: relative;
+                overflow: hidden;
+                border-radius: 28px;
+                background: #17213c;
+                color: white;
+                min-height: 450px;
+                padding: 30px;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                isolation: isolate;
+            }
+
+            .visual svg {
+                position: absolute;
+                width: 100%;
+                height: 100%;
+                inset: 0;
+                z-index: -1;
+            }
+
+            .visual .label {
+                color: #b4c3ff;
+            }
+
+            .visual strong {
+                font-size: 38px;
+                line-height: 1.04;
+                letter-spacing: -.06em;
+                max-width: 300px;
+            }
+
+            .visual small {
+                color: #c3cce4;
+            }
+
+            .strip {
+                display: flex;
+                gap: 12px;
+                flex-wrap: wrap;
+                padding: 22px 0 10px;
+            }
+
+            .chip {
+                border: 1px solid var(--line);
+                border-radius: 100px;
+                padding: 7px 14px;
+                font-size: 12px;
+                font-weight: 650;
+                color: var(--muted);
+            }
+
+            section {
+                padding: 66px 0;
+            }
+
+            .sectionhead {
+                display: flex;
+                justify-content: space-between;
+                align-items: end;
+                gap: 25px;
+                margin-bottom: 28px;
+            }
+
+            .sectionhead h2 {
+                font-size: clamp(35px,5vw,62px);
+                letter-spacing: -.07em;
+                line-height: 1.04;
+                margin: 10px 0 0;
+            }
+
+            .sectionhead p {
+                max-width: 420px;
+                color: var(--muted);
+                margin: 0;
+            }
+
+            .grid {
+                display: grid;
+                grid-template-columns: repeat(12,1fr);
+                gap: 16px;
+            }
+
+            .tile {
+                grid-column: span 4;
+                background: white;
+                border: 1px solid var(--line);
+                border-radius: 24px;
+                padding: 28px;
+                min-height: 230px;
+                display: flex;
+                flex-direction: column;
+                transition: transform .25s,box-shadow .25s;
+            }
+
+            .tile:hover {
+                transform: translateY(-5px);
+                box-shadow: 0 16px 40px #17213c12;
+            }
+
+            .tile.wide {
+                grid-column: span 8;
+            }
+
+            .tile.dark {
+                background: var(--ink);
+                color: white;
+                border-color: var(--ink);
+            }
+
+            .tile.blue {
+                background: var(--blue);
+                color: white;
+                border-color: var(--blue);
+            }
+
+            .tile .num {
+                font-size: 12px;
+                font-weight: 800;
+                opacity: .65;
+            }
+
+            .tile h3 {
+                font-size: 27px;
+                line-height: 1.12;
+                letter-spacing: -.05em;
+                margin: auto 0 10px;
+                padding-top: 32px;
+            }
+
+            .tile p {
+                margin: 0;
+                color: var(--muted);
+                font-size: 15px;
+            }
+
+            .tile.dark p,.tile.blue p {
+                color: #dce4ff;
+            }
+
+            .about {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 40px;
+                background: white;
+                border: 1px solid var(--line);
+                border-radius: 28px;
+                padding: 40px;
+            }
+
+            .about h2 {
+                font-size: 44px;
+                line-height: 1.05;
+                letter-spacing: -.06em;
+                margin: 12px 0;
+            }
+
+            .about p {
+                color: var(--muted);
+                margin: 0 0 15px;
+            }
+
+            .timeline {
+                border-top: 1px solid var(--line);
+            }
+
+            .entry {
+                display: grid;
+                grid-template-columns: 1fr 2.4fr;
+                gap: 28px;
+                padding: 30px 0;
+                border-bottom: 1px solid var(--line);
+            }
+
+            .entry h3 {
+                font-size: 25px;
+                letter-spacing: -.04em;
+                margin: 0;
+            }
+
+            .entry p {
+                color: var(--muted);
+                margin: 8px 0;
+            }
+
+            .entry .label {
+                color: var(--blue);
+            }
+
+            .edu {
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                gap: 16px;
+            }
+
+            .edu .tile {
+                min-height: 200px;
+            }
+
+            .contact {
+                background: var(--ink);
+                color: white;
+                border-radius: 30px;
+                padding: 48px;
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+                gap: 30px;
+            }
+
+            .contact h2 {
+                font-size: clamp(38px,6vw,76px);
+                line-height: 1;
+                letter-spacing: -.075em;
+                margin: 12px 0;
+            }
+
+            .contact p {
+                color: #b8c2d7;
+                max-width: 580px;
+            }
+
+            footer {
+                padding: 28px 0;
+                border-top: 1px solid var(--line);
+                font-size: 12px;
+                color: var(--muted);
+            }
+
+            .foot {
+                display: flex;
+                justify-content: space-between;
+                gap: 15px;
+            }
+
+            .reveal {
+                animation: appear .65s both;
+            }
+
+            @keyframes appear {
+                from {
+                    opacity: 0;
+                    transform: translateY(12px);
+                }
+                to {
+                    opacity: 1;
+                    transform: translateY(0);
+                }
+            }
+
+            @media(max-width:850px) {
+                .hero-grid,.about {
+                    grid-template-columns: 1fr;
+                }
+                .visual {
+                    min-height: 340px;
+                }
+                .tile,.tile.wide {
+                    grid-column: span 6;
+                }
+                .navlinks {
+                    display: none;
+                    position: absolute;
+                    top: 80px;
+                    left: 0;
+                    right: 0;
+                    background: var(--paper);
+                    padding: 24px;
+                    flex-direction: column;
+                    border-bottom: 1px solid var(--line);
+                }
+                .navlinks.open {
+                    display: flex;
+                }
+                .menu {
+                    display: block;
+                    background: none;
+                    border: 1px solid var(--line);
+                    border-radius: 10px;
+                    padding: 10px;
+                    font: inherit;
+                }
+                .sectionhead,.contact {
+                    align-items: flex-start;
+                    flex-direction: column;
+                }
+            }
+
+            @media(max-width:540px) {
+                .wrap {
+                    width: calc(100% - 32px);
+                }
+                .hero {
+                    padding-top: 25px;
+                }
+                h1 {
+                    font-size: clamp(44px,11vw,65px);
+                }
+                .lead {
+                    font-size: 17px;
+                }
+                .tile,.tile.wide {
+                    grid-column: span 12;
+                }
+                .edu,.entry {
+                    grid-template-columns: 1fr;
+                }
+                .about,.contact {
+                    padding: 26px;
+                }
+                .visual {
+                    min-height: 310px;
+                }
+                section {
+                    padding: 40px 0;
+                }
+                .foot {
+                    flex-direction: column;
+                }
+            }
+
+            @media(prefers-reduced-motion:reduce) {
+                *,*::before,*::after {
+                    animation: none!important;
+                    transition: none!important;
+                    scroll-behavior: auto!important;
+                }
+            }
+
+            .cv-shell {
+                background: white;
+                border: 1px solid var(--line);
+                border-radius: 28px;
+                padding: clamp(20px,4vw,48px);
+            }
+
+            .cv-group {
+                margin: 0 0 16px;
+                border: 1px solid var(--line);
+                border-radius: 18px;
+                overflow: hidden;
+            }
+
+            .cv-group summary {
+                cursor: pointer;
+                padding: 20px 24px;
+                font-weight: 800;
+                display: flex;
+                align-items: center;
+                gap: 14px;
+                list-style: none;
+            }
+
+            .cv-group summary::-webkit-details-marker {
+                display: none;
+            }
+
+            .cv-group summary:after {
+                content: '+';
+                margin-left: auto;
+                color: var(--blue);
+                font-size: 24px;
+            }
+
+            .cv-group[open] summary:after {
+                content: '−';
+            }
+
+            .cv-group summary:focus-visible {
+                outline: 2px solid var(--blue);
+                outline-offset: -4px;
+            }
+
+            .cv-group summary:hover {
+                background: #f5f6f9;
+            }
+
+            .cv-group summary span {
+                color: var(--blue);
+                font-size: 12px;
+                letter-spacing: .1em;
+            }
+
+            .cv-body {
+                padding: 0 24px 24px;
+            }
+
+            .cv-body .entry:last-child {
+                border-bottom: 0;
+            }
+
+            .cv-body .entry h3 {
+                font-size: 21px;
+            }
+
+            .cv-skills {
+                display: grid;
+                grid-template-columns: repeat(2,minmax(0,1fr));
+                gap: 14px;
+            }
+
+            .cv-skill {
+                background: var(--paper);
+                border-radius: 16px;
+                padding: 20px;
+            }
+
+            .cv-skill h3 {
+                margin: 0 0 8px;
+                font-size: 17px;
+            }
+
+            .cv-skill p {
+                margin: 0;
+                color: var(--muted);
+                font-size: 14px;
+            }
+
+            .cv-note {
+                color: var(--muted);
+                font-size: 13px;
+                margin: 12px 0 0;
+            }
+
+            .cv-body ul {
+                padding-left: 20px;
+                color: var(--muted);
+            }
+
+            @media(max-width:980px) and (min-width:851px) {
+                .navlinks {
+                    gap: 14px;
+                }
+            }
+
+            @media(max-width:540px) {
+                .cv-skills {
+                    grid-template-columns: 1fr;
+                }
+                .cv-body {
+                    padding: 0 15px 15px;
+                }
+                .cv-group summary {
+                    padding: 16px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="wrap nav">
+                <a class="brand" href="#home"><span class="mark">vd.</span> Vincenzo Dibenedetto</a>
+                <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+                <nav class="navlinks" id="nav">
+                    <a href="#profilo">Profilo</a>
+                    <a href="#competenze">Competenze</a>
+                    <a href="#esperienza">Esperienza</a>
+                    <a href="#formazione">Formazione</a>
+                    <a href="#curriculum">Curriculum</a>
+                    <a class="pill" href="#contatti">Contatti ↗</a>
+                </nav>
+            </div>
+        </header>
+        <main class="wrap" id="home">
+            <div class="hero">
+                <div class="hero-grid">
+                    <div class="hero-copy reveal">
+                        <div class="eyebrow">
+                            <span class="dot"></span>
+                             Engineering · Consulting · Innovation
+                        </div>
+                        <h1>Il cambiamento<br>prende <em>forma.</em></h1>
+                        <p class="lead">Sono Vincenzo Dibenedetto, ingegnere gestionale e consulente. Connetto strategia, persone, processi e tecnologia per accompagnare le organizzazioni nel cambiamento.</p>
+                        <div class="actions">
+                            <a class="pill" href="#esperienza">Esplora il mio percorso ↘</a>
+                            <a class="plain" href="#contatti">Entriamo in contatto</a>
+                        </div>
+                    </div>
+                    <div class="visual reveal">
+                        <svg viewBox="0 0 450 450" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+                            <defs>
+                                <radialGradient id="g">
+                                    <stop stop-color="#5677ff"/>
+                                    <stop offset="1" stop-color="#17213c" stop-opacity="0"/>
+                                </radialgradient>
+                            </defs>
+                            <circle cx="300" cy="200" r="220" fill="url(#g)" opacity=".8"/>
+                            <g fill="none" stroke="#8ca5ff" opacity=".6">
+                                <ellipse cx="245" cy="205" rx="160" ry="70" transform="rotate(-35 245 205)"/>
+                                <ellipse cx="245" cy="205" rx="160" ry="70" transform="rotate(35 245 205)"/>
+                                <ellipse cx="245" cy="205" rx="160" ry="70" transform="rotate(90 245 205)"/>
+                                <circle cx="245" cy="205" r="110" stroke-dasharray="3 7"/>
+                            </g>
+                            <g fill="#d5e0ff">
+                                <circle cx="245" cy="205" r="9"/>
+                                <circle cx="112" cy="270" r="5"/>
+                                <circle cx="377" cy="140" r="5"/>
+                                <circle cx="245" cy="45" r="5"/>
+                            </g>
+                        </svg>
+                        <span class="label">01 — Professional mindset</span>
+                        <div>
+                            <strong>Think in systems.<br>Act with purpose.</strong>
+                            <br>
+                            <small>Visione analitica. Approccio concreto.</small>
+                        </div>
+                    </div>
+                </div>
+                <div class="strip">
+                    <span class="chip">Consulenza strategica</span>
+                    <span class="chip">Healthcare</span>
+                    <span class="chip">Digital transformation</span>
+                    <span class="chip">Data analytics</span>
+                    <span class="chip">Organizzazione</span>
+                </div>
+            </div>
+            <section id="profilo">
+                <div class="about">
+                    <div>
+                        <span class="eyebrow">01 / Chi sono</span>
+                        <h2>Curiosità, metodo e voglia di costruire.</h2>
+                    </div>
+                    <div>
+                        <p>Il mio percorso nasce dall’incontro tra formazione ingegneristica, consulenza e interesse per l’evoluzione delle organizzazioni.</p>
+                        <p>Mi interessa comprendere i sistemi complessi, individuare opportunità di miglioramento e tradurre le idee in soluzioni concrete. Credo nel confronto tra competenze diverse, nell’ascolto e nella formazione continua.</p>
+                    </div>
+                </div>
+            </section>
+            <section id="competenze">
+                <div class="sectionhead">
+                    <div>
+                        <span class="eyebrow">02 / Competenze</span>
+                        <h2>Connettere i punti.</h2>
+                    </div>
+                    <p>Un approccio trasversale, dalla definizione della strategia alla sua implementazione.</p>
+                </div>
+                <div class="grid">
+                    <article class="tile wide dark">
+                        <span class="num">01 — STRATEGIA ↗</span>
+                        <h3>Consulenza direzionale</h3>
+                        <p>Leggere le priorità, definire gli obiettivi e costruire percorsi di evoluzione.</p>
+                    </article>
+                    <article class="tile blue">
+                        <span class="num">02 — INNOVAZIONE ↗</span>
+                        <h3>Trasformazione digitale</h3>
+                        <p>Connettere bisogni organizzativi e possibilità tecnologiche.</p>
+                    </article>
+                    <article class="tile">
+                        <span class="num">03 — ORGANIZZAZIONE</span>
+                        <h3>Processi e modelli operativi</h3>
+                        <p>Analizzare attività, ruoli e opportunità di miglioramento.</p>
+                    </article>
+                    <article class="tile">
+                        <span class="num">04 — DATI</span>
+                        <h3>Data analytics</h3>
+                        <p>Trasformare le informazioni in supporto alle decisioni.</p>
+                    </article>
+                    <article class="tile">
+                        <span class="num">05 — RELAZIONI</span>
+                        <h3>Stakeholder engagement</h3>
+                        <p>Facilitare il dialogo e il lavoro multidisciplinare.</p>
+                    </article>
+                    <article class="tile wide">
+                        <span class="num">06 — CAMBIAMENTO</span>
+                        <h3>Progettazione e implementazione</h3>
+                        <p>Tradurre gli obiettivi in attività e soluzioni utilizzabili.</p>
+                    </article>
+                </div>
+            </section>
+            <section id="esperienza">
+                <div class="sectionhead">
+                    <div>
+                        <span class="eyebrow">03 / Esperienza</span>
+                        <h2>Dalla visione all’azione.</h2>
+                    </div>
+                </div>
+                <div class="timeline">
+                    <article class="entry">
+                        <div class="label">
+                            Esperienza attuale
+                        </div>
+                        <div>
+                            <h3>Senior Healthcare Consultant</h3>
+                            <strong>Partner4Innovation — Gruppo Digital360</strong>
+                            <p>Consulenza strategica e organizzativa a supporto di percorsi di trasformazione e innovazione, analisi dei processi e confronto con gli stakeholder.</p>
+                        </div>
+                    </article>
+                    <article class="entry">
+                        <div class="label">
+                            Esperienze progettuali
+                        </div>
+                        <div>
+                            <h3>Analisi e miglioramento dei servizi</h3>
+                            <p>Progettualità in ambito pubblico e organizzativo, con esperienze in Piemonte, Lombardia e Calabria.</p>
+                        </div>
+                    </article>
+                    <article class="entry">
+                        <div class="label">
+                            Approccio di lavoro
+                        </div>
+                        <div>
+                            <h3>Accompagnamento al cambiamento</h3>
+                            <p>Dall’ascolto dei bisogni alla definizione del modello operativo e al supporto all’implementazione.</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <section id="formazione">
+                <div class="sectionhead">
+                    <div>
+                        <span class="eyebrow">04 / Formazione</span>
+                        <h2>Continuare a imparare.</h2>
+                    </div>
+                </div>
+                <div class="edu">
+                    <article class="tile">
+                        <span class="num">LAUREA MAGISTRALE</span>
+                        <h3>Ingegneria Gestionale</h3>
+                        <p>Politecnico di Torino · ICT &amp; Data Analytics</p>
+                    </article>
+                    <article class="tile">
+                        <span class="num">MASTER DI II LIVELLO · IN CORSO</span>
+                        <h3>Organizzazione e Innovazione nella Pubblica Amministrazione</h3>
+                        <p>Sole 24 Ore Formazione</p>
+                    </article>
+                </div>
+            </section>
+            <section id="curriculum">
+                <div class="sectionhead">
+                    <div>
+                        <span class="eyebrow">05 / Curriculum vitae</span>
+                        <h2>Il mio percorso, in dettaglio.</h2>
+                    </div>
+                    <p>Esperienze, formazione e competenze: una panoramica del mio percorso professionale.</p>
+                </div>
+                <div class="cv-shell">
+                    <details class="cv-group" open>
+                        <summary><span>01</span>Esperienze lavorative</summary>
+                        <div class="cv-body">
+                            <div class="timeline">
+                                <article class="entry">
+                                    <div class="label">
+                                        Attuale
+                                    </div>
+                                    <div>
+                                        <h3>Senior Healthcare Consultant</h3>
+                                        <strong>Partner4Innovation — Gruppo Digital360</strong>
+                                        <p>Consulenza strategica e organizzativa, innovazione digitale e analisi dei processi.</p>
+                                    </div>
+                                </article>
+                                <article class="entry">
+                                    <div class="label">
+                                        09/2022 – 02/2024
+                                    </div>
+                                    <div>
+                                        <h3>Health-care Solution Consultant</h3>
+                                        <strong>Engineering Ingegneria Informatica S.p.A.</strong>
+                                        <p>Supporto allo sviluppo di nuovi prodotti, assistenza ai clienti, programmazione e gestione delle attività. Avvii SovraCUP Piemonte Privati e Calabria.</p>
+                                    </div>
+                                </article>
+                                <article class="entry">
+                                    <div class="label">
+                                        07/2018 – 09/2022
+                                    </div>
+                                    <div>
+                                        <h3>Responsabile Marketing – Social Media Manager</h3>
+                                        <strong>DIBENFIN Finanziamenti</strong>
+                                        <p>Gestione del sito web e dei profili social, creazione di contenuti pubblicitari.</p>
+                                    </div>
+                                </article>
+                                <article class="entry">
+                                    <div class="label">
+                                        2018 – 2019
+                                    </div>
+                                    <div>
+                                        <h3>Steward</h3>
+                                        <strong>Netmi – People meet work</strong>
+                                        <p>Sicurezza, controllo e gestione dei flussi di accesso e uscita durante eventi.</p>
+                                    </div>
+                                </article>
+                                <article class="entry">
+                                    <div class="label">
+                                        07/2017 – 08/2017
+                                    </div>
+                                    <div>
+                                        <h3>Gestione clienti e assistenza bagnanti</h3>
+                                        <strong>Ditta Lentini Fabio</strong>
+                                        <p>Responsabile spiaggia e assistenza bagnanti.</p>
+                                    </div>
+                                </article>
+                                <article class="entry">
+                                    <div class="label">
+                                        06/2016 – 08/2016
+                                    </div>
+                                    <div>
+                                        <h3>Gestione clienti e assistenza bagnanti</h3>
+                                        <strong>Sital S.r.l.</strong>
+                                        <p>Organizzazione logistica, gestione dei flussi e responsabilità spiaggia.</p>
+                                    </div>
+                                </article>
+                                <article class="entry">
+                                    <div class="label">
+                                        07/2015 – 08/2015
+                                    </div>
+                                    <div>
+                                        <h3>Gestione clienti e assistenza bagnanti</h3>
+                                        <strong>Borgo Rio Favara Asset S.r.l.</strong>
+                                        <p>Organizzazione logistica, gestione dei flussi e responsabilità spiaggia.</p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </details>
+                    <details class="cv-group" >
+                        <summary><span>02</span>Istruzione e formazione</summary>
+                        <div class="cv-body">
+                            <div class="timeline">
+                                <article class="entry">
+                                    <div class="label">
+                                        In corso
+                                    </div>
+                                    <div>
+                                        <h3>Master di II livello in Organizzazione e Innovazione nella Pubblica Amministrazione</h3>
+                                        <strong>Sole 24 Ore Formazione</strong>
+                                        <p></p>
+                                    </div>
+                                </article>
+                                <article class="entry">
+                                    <div class="label">
+                                        2025
+                                    </div>
+                                    <div>
+                                        <h3>Laurea magistrale in Ingegneria Gestionale</h3>
+                                        <strong>Politecnico di Torino</strong>
+                                        <p>ICT e data analytics per il management.</p>
+                                    </div>
+                                </article>
+                                <article class="entry">
+                                    <div class="label">
+                                        2022
+                                    </div>
+                                    <div>
+                                        <h3>Laurea in Ingegneria Gestionale (L-9)</h3>
+                                        <strong>Politecnico di Torino</strong>
+                                        <p></p>
+                                    </div>
+                                </article>
+                                <article class="entry">
+                                    <div class="label">
+                                        2017
+                                    </div>
+                                    <div>
+                                        <h3>Diploma di Liceo Scientifico – Scienze Applicate</h3>
+                                        <strong>Liceo G. Curcio – Ispica</strong>
+                                        <p></p>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </details>
+                    <details class="cv-group" >
+                        <summary><span>03</span>Competenze tecniche e manageriali</summary>
+                        <div class="cv-body">
+                            <div class="cv-skills">
+                                <article class="cv-skill">
+                                    <h3>Data analytics &amp; database</h3>
+                                    <p>SQL avanzato, interrogazioni OLAP, data warehouse, CRM analytics, data mining, statistica.</p>
+                                </article>
+                                <article class="cv-skill">
+                                    <h3>Programmazione e modellazione</h3>
+                                    <p>C++, basi di MATLAB, programmazione lineare, analisi matematica applicata, basi di blockchain.</p>
+                                </article>
+                                <article class="cv-skill">
+                                    <h3>Operations &amp; supply chain</h3>
+                                    <p>Gestione della supply chain, filiere produttive e modelli di gestione aziendale.</p>
+                                </article>
+                                <article class="cv-skill">
+                                    <h3>Project &amp; quality management</h3>
+                                    <p>Gestione del ciclo di vita dei progetti, progettazione e conduzione di sistemi di gestione della qualità.</p>
+                                </article>
+                                <article class="cv-skill">
+                                    <h3>Strategia e finanza</h3>
+                                    <p>Trasformazione digitale orientata agli obiettivi di business, teorie economiche ed entrepreneurial finance.</p>
+                                </article>
+                                <article class="cv-skill">
+                                    <h3>Produttività</h3>
+                                    <p>Buona conoscenza di Office Suite.</p>
+                                </article>
+                            </div>
+                        </div>
+                    </details>
+                    <details class="cv-group" >
+                        <summary><span>04</span>Lingue e competenze trasversali</summary>
+                        <div class="cv-body">
+                            <div class="cv-skills">
+                                <article class="cv-skill">
+                                    <h3>Italiano</h3>
+                                    <p>Madrelingua.</p>
+                                </article>
+                                <article class="cv-skill">
+                                    <h3>Inglese</h3>
+                                    <p>Livello intermedio nella lettura, scrittura ed espressione orale.</p>
+                                </article>
+                                <article class="cv-skill">
+                                    <h3>Competenze trasversali</h3>
+                                    <p>Resilienza, adattamento, creatività, apprendimento attivo, problem solving, team working, leadership e determinazione.</p>
+                                </article>
+                            </div>
+                        </div>
+                    </details>
+                    <details class="cv-group" >
+                        <summary><span>05</span>Volontariato e interessi</summary>
+                        <div class="cv-body">
+                            <ul>
+                                <li>Responsabile logistica e organizzazione dei centri Drive-In per lo screening SARS-CoV-2 a Ispica.</li>
+                                <li>Volontario di protezione civile e responsabile logistica e attrezzature — Associazione Futura.</li>
+                                <li>Partecipazione al Climathon Torino 2019.</li>
+                                <li>Musicista — sassofono.</li>
+                                <li>Patenti A1 e B.</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+            </section>
+            <section id="contatti">
+                <div class="contact">
+                    <div>
+                        <span class="label">06 / Contatti</span>
+                        <h2>Costruiamo<br>qualcosa di valore.</h2>
+                        <p>Disponibile al confronto su progetti, opportunità professionali e iniziative di innovazione.</p>
+                    </div>
+                    <a class="pill" href="https://www.linkedin.com/in/vincenzo-dibenedetto-51b10a1a7" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                </div>
+            </section>
+        </main>
+        <footer>
+            <div class="wrap foot">
+                <span>© <span id="year">2026</span> Vincenzo Dibenedetto</span>
+                <a href="#home">Torna all’inizio ↑</a>
+            </div>
+        </footer>
+        <script>
+            const b = document.querySelector('.menu'),
+                  n = document.querySelector('#nav');
+
+            b.addEventListener('click', () => {
+                const v = n.classList.toggle('open');
+                b.setAttribute('aria-expanded', v);
+            });
+
+            n.querySelectorAll('a').forEach(a => a.addEventListener('click', () => {
+                n.classList.remove('open');
+                b.setAttribute('aria-expanded', 'false');
+            }));
+
+            document.querySelector('#year').textContent = new Date().getFullYear();
+        </script>
+    </body>
 </html>
